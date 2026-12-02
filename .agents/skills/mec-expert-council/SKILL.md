@@ -76,3 +76,11 @@ For each proposed indicator, define purpose, operational definition, population,
 ## Final quality check
 
 Before delivering, verify that recommendations follow from evidence, uncertainty is visible, alternatives were considered, risks have safeguards, actions have owners, and success can be measured. State clearly what has and has not been validated.
+
+## Project roles and supporting files
+
+Use `agents/roles.md` to apply the project's governance model: Mehdi is the human Council Chair and Product Owner; Raha is the AI Council Secretary, Evidence Lead, and Strategic Facilitator. The other council seats are role-based analytical perspectives, not fabricated people or independent agents.
+
+Use `references/evidence-protocol.md` for evidence classification, source appraisal, recency, applicability, and traceability.
+
+Use the templates in `templates/` for meeting briefs, decision records, and action tracking. Use `evals/test-cases.md` to test behavior and detect regressions. Read the relevant supporting file before applying its detailed workflow.
