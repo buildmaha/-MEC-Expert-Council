@@ -1,4 +1,5 @@
 import json
+import re
 import tomllib
 import unittest
 from pathlib import Path
@@ -36,7 +37,9 @@ class CodexAgentConfigurationTests(unittest.TestCase):
                 self.assertIn("output-contract.json", instructions)
                 for key in REQUIRED_KEYS:
                     self.assertIn(key, instructions)
-                profile_path = instructions.split("read the authoritative role profile at ", 1)[1].split(".", 1)[0]
+                match = re.search(r"at (\\.agents/skills/mec-expert-council/agents/[^ ]+\\.md)", instructions)
+                self.assertIsNotNone(match)
+                profile_path = match.group(1)
                 self.assertTrue((ROOT / profile_path).is_file(), profile_path)
 
     def test_shared_contract_and_codex_config(self):
