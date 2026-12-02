@@ -1,0 +1,2 @@
+action_id,decision_id,action,accountable_role,supporting_roles,due_date,deliverable,verification_evidence,status,blocker,last_updated
+A-001,D-001,Example only - replace with a real action,Project lead,Relevant team,YYYY-MM-DD,Defined deliverable,Link or evidence,Not started,,YYYY-MM-DD
