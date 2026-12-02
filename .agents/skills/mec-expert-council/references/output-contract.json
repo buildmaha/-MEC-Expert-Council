@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "required_fields": [
+    "profile_id",
+    "perspective",
+    "decision_relevance",
+    "evidence_reviewed",
+    "findings",
+    "unknowns_and_assumptions",
+    "risks_and_counterarguments",
+    "recommendation",
+    "what_would_change_this_view",
+    "confidence",
+    "confidence_rationale"
+  ],
+  "evidence_labels": [
+    "external_evidence",
+    "local_data",
+    "fact",
+    "inference",
+    "assumption",
+    "hypothesis",
+    "unknown"
+  ],
+  "confidence_values": [
+    "high",
+    "moderate",
+    "low",
+    "insufficient"
+  ],
+  "integrity_constraints": {
+    "fabricated_sources_allowed": false,
+    "fabricated_statistics_allowed": false,
+    "fabricated_credentials_allowed": false,
+    "claim_independent_agent_execution_without_host_execution": false,
+    "human_chair_retains_final_decision": true
+  }
+}
