@@ -6,7 +6,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 AGENTS_DIR = ROOT / ".codex" / "agents"
-PROFILES_DIR = ROOT / ".agents" / "skills" / "mec-expert-council" / "agents"
 CONTRACT = ROOT / ".agents" / "skills" / "mec-expert-council" / "references" / "output-contract.json"
 
 EXPECTED = {
@@ -37,7 +36,7 @@ class CodexAgentConfigurationTests(unittest.TestCase):
                 self.assertIn("output-contract.json", instructions)
                 for key in REQUIRED_KEYS:
                     self.assertIn(key, instructions)
-                match = re.search(r"at (\\.agents/skills/mec-expert-council/agents/[^ ]+\\.md)", instructions)
+                match = re.search(r"at (\.agents/skills/mec-expert-council/agents/[^ ]+\.md)", instructions)
                 self.assertIsNotNone(match)
                 profile_path = match.group(1)
                 self.assertTrue((ROOT / profile_path).is_file(), profile_path)
